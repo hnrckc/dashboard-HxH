@@ -1,0 +1,10 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteRule ^src(?:/|$) - [F,L]
+RewriteRule ^$ public/ [R=302,L]
+
+<FilesMatch "^\.env">
+  Require all denied
+</FilesMatch>
+
